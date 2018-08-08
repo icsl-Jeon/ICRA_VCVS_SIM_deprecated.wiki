@@ -6,8 +6,7 @@
     roscd zed_wrapper/launch
     gedit zed_camera.launch
 
-**in src/zed_wrapper_nodelet.cpp** 
-
+_Note: parameter max_depth : should change code in **in src/zed_wrapper_nodelet.cpp**_
  ```
 <node name="zed_wrapper_node" pkg="zed_wrapper" type="zed_wrapper_node" output="screen" required="true"><!-- launch-prefix="valgrind" --> 
 
