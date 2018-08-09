@@ -8,7 +8,7 @@
 
 _Note: parameter max_depth : should change code in **in src/zed_wrapper_nodelet.cpp**_
 
-### zed_camera.launch**
+### zed_camera.launch
  ```
 <node name="zed_wrapper_node" pkg="zed_wrapper" type="zed_wrapper_node" output="screen" required="true"><!-- launch-prefix="valgrind" --> 
 
@@ -68,4 +68,11 @@ _Note: parameter max_depth : should change code in **in src/zed_wrapper_nodelet.
 
 ### transformation : from /world to /zed_center 
  
+# OCTOMAP 
+
+## topic chage
+
+**in octomap_server/launch**
+
+`<remap from="cloud_in" to="zed/point_cloud/cloud_registered"/>`
 
