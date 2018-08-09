@@ -26,7 +26,7 @@ after connecting jetson and laptop via IP
 `roslaunch px4_gcs hss.launch`
 
 
-# 3. in on board Computer (jetson)
+# 3. in on board Computer (Jetson)
 ## **install mavros + rate controller**
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
