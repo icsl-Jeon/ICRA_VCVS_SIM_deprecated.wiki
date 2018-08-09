@@ -23,7 +23,7 @@ catkin init
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
 # 3. in on board Computer (jetson)
-**install mavros**
+## **install mavros**
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
 `git clone http://icsl_Jeon@bitbucket.org/icsl_multirotor/rate_controller.git`
