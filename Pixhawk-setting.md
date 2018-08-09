@@ -5,13 +5,15 @@ to use this program, sudo chmod 666 /dev/ACM0
 
 
 # 2. in ground Control Station (labtop)
-**install package mavros**
+**install package mavros + px4_gcs (modified version for kinetic)**
 
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
 # 3. in on board Computer (jetson)
+**install mavros**
+https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
-
+`http://icsl_Jeon@bitbucket.org/icsl_multirotor/rate_controller.git`
 
 
 
