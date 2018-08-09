@@ -1,14 +1,14 @@
 # ZED ROS WRAPPER 
 
 ## zed_wrapper
-**major parameter tunning**
+### **major parameter tunning**
  
     roscd zed_wrapper/launch
     gedit zed_camera.launch
 
 _Note: parameter max_depth : should change code in **in src/zed_wrapper_nodelet.cpp**_
 
-**zed_camera.launch**
+### zed_camera.launch**
  ```
 <node name="zed_wrapper_node" pkg="zed_wrapper" type="zed_wrapper_node" output="screen" required="true"><!-- launch-prefix="valgrind" --> 
 
@@ -66,6 +66,6 @@ _Note: parameter max_depth : should change code in **in src/zed_wrapper_nodelet.
     </node>
 ```
 
-
+### transformation : from /world to /zed_center 
  
 
