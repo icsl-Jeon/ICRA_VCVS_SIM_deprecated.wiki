@@ -18,7 +18,7 @@ catkin init
 
 
 
-**install package mavros + px4_gcs (modified version for kinetic)**
+## **install package mavros + px4_gcs (modified version for kinetic)**
 
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
