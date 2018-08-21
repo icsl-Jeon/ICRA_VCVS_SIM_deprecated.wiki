@@ -27,10 +27,15 @@ after connecting jetson and laptop via IP
 
 
 # 3. in on board Computer (Jetson)
+## everything
+https://drive.google.com/open?id=1JzViybUmDANLfB1sj5XBEadbklpyMaBN
+
 ## **install mavros + rate controller**
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
 `git clone http://icsl_Jeon@bitbucket.org/icsl_multirotor/rate_controller.git`
+
+
 
 ## RUN 
 after connecting jetson and laptop via IP 
