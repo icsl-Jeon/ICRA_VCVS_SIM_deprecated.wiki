@@ -1,6 +1,6 @@
 # 1. Qgroundcontrol 
 This program is used for calibration of pixhawk
-to use this program, sudo chmod 666 /dev/ACM0
+to use this program, sudo chmod 666 /dev/ttyACM0
 
 
 
