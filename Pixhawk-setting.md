@@ -1,3 +1,5 @@
+# 0. See Ubuntu init in ROS_tutorial wiki
+
 # 1. Qgroundcontrol 
 This program is used for calibration of pixhawk
 to use this program, sudo chmod 666 /dev/ttyACM0
@@ -27,13 +29,20 @@ after connecting jetson and laptop via IP
 
 
 # 3. in on board Computer (Jetson)
-## everything
+## to be downloaded 
 https://drive.google.com/open?id=1JzViybUmDANLfB1sj5XBEadbklpyMaBN
 
 ## **install mavros + rate controller**
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
 
 `git clone http://icsl_Jeon@bitbucket.org/icsl_multirotor/rate_controller.git`
+
+## before install
+```
+sudo pip install future
+sudo apt-get install ros-kinetic-control-toolbox 
+```
+
 
 
 
