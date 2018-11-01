@@ -53,4 +53,13 @@ roslaunch mavros px4.launch
 roslaunch rate_controller vicon_dob.launch
 ```
 
+## Futaba -> rc/in of mavros node 
+axes 
+1. throttle (thrust)
+2. pitch 
+3. roll 
+4. yaw
+5. kill switch (-1,1 binary)
+
+
 
