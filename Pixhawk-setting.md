@@ -71,4 +71,5 @@ roslaunch rate_controller vicon_dob.launch
 6. D switch -> Mode change btw rc and setpoint mode (will be implemented) 
 7. B switch -> freeze there   
 
-
+## RC out 
+channels[0:7] => motors PWM - 900 off / 1200 normal
