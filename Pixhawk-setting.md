@@ -59,7 +59,7 @@ axes
 2. pitch 
 3. roll 
 4. yaw
-5. kill switch (-1,1 binary)
-
+5. F switch -> kill switch (-1,1 binary)  
+6. C switch 
 
 
