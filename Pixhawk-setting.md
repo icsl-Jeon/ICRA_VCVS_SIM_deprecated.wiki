@@ -4,7 +4,9 @@
 This program is used for calibration of pixhawk
 to use this program, sudo chmod 666 /dev/ttyACM0
 
-
+## Flight Modes settings 
+Mode channel setting -> Flight mode1 : manual(RC remocon) / Flight mode6: position (sp in ros)
+Kill switch channel 
 
 # 2. in ground Control Station (labtop: Master)
 
@@ -68,4 +70,5 @@ roslaunch rate_controller vicon_dob.launch
 5. F switch -> kill switch (-1,1 binary)  
 6. D switch -> Mode change btw rc and setpoint mode (will be implemented) 
 7. B switch -> freeze there   
+
 
