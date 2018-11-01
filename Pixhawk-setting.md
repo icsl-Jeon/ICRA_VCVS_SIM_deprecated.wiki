@@ -53,13 +53,19 @@ roslaunch mavros px4.launch
 roslaunch rate_controller vicon_dob.launch
 ```
 
-## Futaba -> rc/in of mavros node 
-axes 
+## Futaba(t10j) -> rc/in of mavros node 
+
+### additional switch setting : 
+1. press and hold + key
+2. AUX CHAN 
+3. assign Sw + button to 5~ 8 channels 
+
+### axes 
 1. throttle (thrust)
 2. pitch 
 3. roll 
 4. yaw
 5. F switch -> kill switch (-1,1 binary)  
-6. C switch 
-
+6. D switch -> Mode change btw rc and setpoint mode (will be implemented) 
+7. B switch -> freeze there   
 
