@@ -1,5 +1,15 @@
 # 0. See Ubuntu init in ROS_tutorial wiki
 
+# 0. mavros install 
+follow the instruction here
+https://dev.px4.io/kr/ros/mavros_installation.html
+
+for geograpic error 
+```
+cd /home/donghee/catkin_ws/src/mavros/mavros/scripts
+sudo ./install_geographiclib_dataset.sh
+```
+
 # 1. Qgroundcontrol 
 This program is used for calibration of pixhawk
 to use this program, sudo chmod 666 /dev/ttyACM0
