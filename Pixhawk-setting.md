@@ -25,10 +25,19 @@ we have to use catkin build system not catkin_make workspace
 for that, follow the procedure 
 ```
 sudo apt-get install python-catkin-tools
+sudo apt-get install ros-kinetic-qt-build
 mkdir mavros_ws
 cd mavros_ws
 catkin init
+
 ```
+
+### Also BOOST_JOIN error ;
+
+
+
+
+
 
 ## **install package mavros + px4_gcs (modified version for kinetic)**
 
