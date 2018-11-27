@@ -17,6 +17,7 @@ to use this program, sudo chmod 666 /dev/ttyACM0
 ## Some settings
 
 CBRK_USB_CHK -> disable
+CBRK_IO_SAFETY -> disable
 
 ## Flight Modes settings 
 1. Mode channel setting -> Flight mode1 : manual(RC remocon) / Flight mode6: position (sp in ros)
