@@ -14,11 +14,17 @@ sudo ./install_geographiclib_dataset.sh
 This program is used for calibration of pixhawk
 to use this program, sudo chmod 666 /dev/ttyACM0
 
+## Some settings
+
+CBRK_USB_CHK -> disable
+
 ## Flight Modes settings 
 1. Mode channel setting -> Flight mode1 : manual(RC remocon) / Flight mode6: position (sp in ros)
 2. Kill switch channel 
 3. Sadly, pixhawk can receive only 6 channels 
 # 2. in ground Control Station (labtop: Master)
+
+
 
 ## dependencies
 we have to use catkin build system not catkin_make workspace 
