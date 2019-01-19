@@ -49,7 +49,8 @@ catkin init
 ## **install package mavros + px4_gcs (modified version for kinetic)**
 
 https://drive.google.com/open?id=1m_dq0wMZcBkkOA7ngVwTCJVCyssHr199
-
+## optional: px4 firmware
+https://icsl_Jeon@bitbucket.org/icsl_multirotor/px4.git
 ## RUN 
 after connecting jetson and laptop via IP 
 
